@@ -1,0 +1,10 @@
+{
+  "description": "Manage print jobs, printer availability, and scheduling in one dashboard, with live queue controls and analytics for campuses and print teams.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
